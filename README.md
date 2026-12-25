@@ -1,5 +1,7 @@
 # The d-bar distance between invariant determinantal measures is bounded by the trace norm
 
+Zenodo: [doi:10.5281/zenodo.24209164](https://doi.org/10.5281/zenodo.24209164) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem, Jerusalem, Israel.
 
 Let Γ be a finitely generated sofic group. Lyons and Thom bounded Ornstein's d-bar distance between the determinantal
